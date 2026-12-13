@@ -1,10 +1,10 @@
-# 🌳 Projeto Árvore AVL em C#
+# Projeto Árvore AVL em C#
 
 Este projeto implementa uma **Árvore AVL (Adelson-Velsky and Landis)** em C#, utilizando uma abordagem modular com dois projetos:
 - **Class Library**: Contém a lógica da árvore AVL.
 - **WPF App**: Visualização gráfica da árvore balanceada.
 
-## 📚 Funcionalidades
+## Funcionalidades
 
 - Inserção de nós na árvore
 - Remoção de nós com balanceamento automático
@@ -36,7 +36,7 @@ Este projeto implementa uma **Árvore AVL (Adelson-Velsky and Landis)** em C#, u
 
 ![Arvore 5](Images/Arvore-5.png)
 
-### 🌀 Animações (GIFs)
+### Animações (GIFs)
 
 *Balanceamento após inserções* 
 ![Arvore 6](Images/Arvore-6.gif)
@@ -51,7 +51,7 @@ Este projeto implementa uma **Árvore AVL (Adelson-Velsky and Landis)** em C#, u
 - Paradigma de Programação Orientada a Objetos
 - Estrutura modular em múltiplos projetos
 
-## 🚀 Como Executar
+## Como Executar
 
 1. Clone este repositório:
    ```bash
