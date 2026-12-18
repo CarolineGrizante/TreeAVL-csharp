@@ -1,58 +1,90 @@
-# Projeto Árvore AVL em C#
+<h1 align="center"> AVL Tree Project in C# </h1>
 
-Este projeto implementa uma **Árvore AVL (Adelson-Velsky and Landis)** em C#, utilizando uma abordagem modular com dois projetos:
-- **Class Library**: Contém a lógica da árvore AVL.
-- **WPF App**: Visualização gráfica da árvore balanceada.
+<p align="center">
+  This project implements an <strong>AVL Tree (Adelson-Velsky and Landis)</strong> in C#, using a modular approach with multiple projects:
+  <br/>
+  <strong>Class Library:</strong> Contains the core AVL tree logic.
+  <br/>
+  <strong>WPF App:</strong> Graphical visualization of the balanced tree.
+</p>
 
-## Funcionalidades
+<p align="center">
+  <a href="README.pt-BR.md">🇧🇷 Read in Portuguese</a>
+</p>
 
-- Inserção de nós na árvore
-- Remoção de nós com balanceamento automático
-- Busca de elementos
-- Impressão da árvore (em ordem, pré-ordem, pós-ordem)
-- Cálculo de altura e fator de balanceamento
-- Visualização gráfica interativa da árvore (via WPF)
+---
 
-## 📸 Imagens do Projeto
+## Features
+
+- Node insertion into the tree
+- Node removal with automatic rebalancing
+- Element search
+- Tree traversal printing (in-order, pre-order, post-order)
+- Height and balance factor calculation
+- Interactive graphical visualization of the tree (via WPF)
+
+---
+
+## Project Screenshots and GIFs
 
 ### Console App
 
-*Menu de interação com o usuário*
-![Arvore 1](Images/Arvore-1.png)
+*User interaction menu*  
+![Tree 1](Images/Arvore-1.png)
 
-*Resultado do arquivo texto carregado* 
-![Arvore 2](Images/Arvore-2.png)
+*Loaded text file result*  
+![Tree 2](Images/Arvore-2.png)
 
-*Exemplo de remoção*
-![Arvore 3](Images/Arvore-3.png)
+*Removal example*  
+![Tree 3](Images/Arvore-3.png)
 
-### Visualização Gráfica (WPF)
+### Graphical Visualization (WPF)
 
-*Visualização dos Comandos*
+*Commands visualization*  
+![Tree 4](Images/Arvore-4.png)
 
-![Arvore 4](Images/Arvore-4.png)
+*Commands visualization*  
+![Tree 5](Images/Arvore-5.png)
 
-*Visualização dos Comandos* 
+### Animations (GIFs)
 
-![Arvore 5](Images/Arvore-5.png)
+*Balancing after insertions*  
+![Tree 6](Images/Arvore-6.gif)
 
-### Animações (GIFs)
+*Dynamic visualization*  
+![Tree 7](Images/Arvore-7.gif)
 
-*Balanceamento após inserções* 
-![Arvore 6](Images/Arvore-6.gif)
+---
 
-*Visualização dinâmica* 
-![Arvore 7](Images/Arvore-7.gif)
+## Technologies Used
 
-## 🛠️ Tecnologias Utilizadas
+- **Language:** C# (.NET)
+- **UI Framework:** WPF for graphical interface
+- **Paradigm:** Object-Oriented Programming (OOP)
+- **Architecture:** Modular multi-project structure
 
-- C# (.NET)
-- WPF para interface gráfica
-- Paradigma de Programação Orientada a Objetos
-- Estrutura modular em múltiplos projetos
+---
 
-## Como Executar
+## How to Run the Project
 
-1. Clone este repositório:
+### Prerequisites
+- [.NET SDK](https://dotnet.microsoft.com/download) installed
+- [Visual Studio](https://visualstudio.microsoft.com/) (recommended for WPF applications on Windows)
+
+### Steps
+1. Clone this repository:
    ```bash
-   git clone https://github.com/CarolineGrizante/TreeAVL-csharp.git
+   git clone [https://github.com/CarolineGrizante/TreeAVL-csharp.git](https://github.com/CarolineGrizante/TreeAVL-csharp.git)
+   ```
+2. Navigate to the project folder:
+   ```bash
+   cd TreeAVL-csharp
+   ```
+3. Open the `.sln` file in **Visual Studio** and press `F5` to build and run the project.
+   *(Set either the Console App or the WPF App as the Startup Project in Solution Explorer to run the desired interface.)*
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
